@@ -1,6 +1,6 @@
-Welcome to the nuclide-data wiki!
+[Welcome to the nuclide-data wiki!](https://github.com/barionleg/nuclide-data/wiki/Home/)
 
-
+on Physic_Chemie enad dialect LOMONOSOV & MENdELEEV I understand better, then on nixt so equal speech with text, Englisch är (förmodligen när man vill förstå Seakspir [SexPIR, o'där [}öder{] вSexPÄR], or mayby Я.иР хеZ). it is more speechers improvisacion, then equal with d'wÅRdginal text wroted writeen by Autor, where he gives to reader possibility to beautify d'wÅrdginal minds in text synthesis with speechers epoque. More flexible Languaged / Landuaged speech are last 50 Years (Jahres, ÅR, god = ) old Française ... Today Cruenncy could be like 'yrkes' identificator at ex Ackadembourgers Murseer  
 
 <html>
 <body>
