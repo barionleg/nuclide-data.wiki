@@ -153,6 +153,6 @@ simple dicay models happends in our grbidge bucket (more advanced garbidge recto
 
 
 <img width="492" height="310" alt="image" src="https://github.com/user-attachments/assets/d5a5cfd8-9515-4ef6-a259-9ecce3566428" />
-<img width="497" height="307" alt="image" src="https://github.com/user-attachments/assets/0dbaf20c-afd4-46b4-b94c-1c8296712003" />
+<img width="495" height="314" alt="image" src="https://github.com/user-attachments/assets/3dab4e70-5a98-4def-8316-2c176c18cda6" />
 
 
