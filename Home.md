@@ -1,5 +1,9 @@
 [Welcome to the nuclide-data wiki!](https://github.com/barionleg/nuclide-data/wiki/Home/)
 
+```
+
+```
+
 on Physic_Chemie enad dialect LOMONOSOV & MENdELEEV I understand better, then on nixt so equal speech with text, Englisch är (förmodligen när man vill förstå Seakspir [SexPIR, o'där [}öder{] вSexPÄR], or mayby Я.иР хеZ). it is more speechers improvisacion, then equal with d'wÅRdginal text wroted writeen by Autor, where he gives to reader possibility to beautify d'wÅrdginal minds in text synthesis with speechers epoque. More flexible Languaged / Landuaged speech are last 50 Years  old Française ... Today Cruenncy could be like 'yrkes' identificator at ex Ackadembourgers Murseer  
 
 * JAhRES, ÅR, god = Jahres, ÅR, god гОД = 🚸☀ $©lar cycle citculation around so called '"'"'black holl'"'"' or шАвЕ нопП = wave holl, 💧☵ воДАСАн. vog.ASAN ⛈, maybe inclusive vog.ÅSÅN vogue OSON ... I explain bit hæra_ck_glifes, where ck = dancing human or homan, h²oMAN = воДА_ми_они; ⚻ where dancing man or woman = шøман, NORdIC Sjøman. so when we study on Physic Chemie Py_C_ckuü wroten on Translit, explonation of iCRylic or "Cyrilic". 
