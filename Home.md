@@ -177,7 +177,13 @@ so here we got 2 bait a nuclear chart or diagramm with one simle charachter
 
 data get by API 🚡 link:  [nds.iaea.org/relnsd/v1/data?](https://nds.iaea.org/relnsd/v1/data?) 
 
+following that link https://www-nds.iaea.org/relnsd/vcharthtml/api_v0_guide.html
+
+<img width="1347" height="753" alt="image" src="https://github.com/user-attachments/assets/4cf67592-bb70-4655-9d30-840a2babbd8f" />
 
 
 [livechart.csv](https://github.com/user-attachments/files/23282047/livechart.csv)
+
+
+# Actually that are disciple people do in KB = konstruktor 🌉 büros, but nobody belives genetic sequency, becquse nobody came from so long way from galaxy ⛍ , but that are not reasone like habitants of Mursee of Real ITALY & EuroPE shown on MAP, there so called NEW 3ELLANd stay alone after some cataclismes like lonley d'B.ITALY 
 
