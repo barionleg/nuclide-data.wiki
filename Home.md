@@ -175,4 +175,9 @@ so here we got 2 bait a nuclear chart or diagramm with one simle charachter
 
 <img width="755" height="292" alt="image" src="https://github.com/user-attachments/assets/f81d9abe-b533-4a93-beca-1e8495281f9f" />
 
+data get by API 🚡 link:  [nds.iaea.org/relnsd/v1/data?](https://nds.iaea.org/relnsd/v1/data?) 
+
+
+
+[livechart.csv](https://github.com/user-attachments/files/23282047/livechart.csv)
 
