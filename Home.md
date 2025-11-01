@@ -123,3 +123,9 @@ https://periodictable.com/Isotopes/001.1/index.dm.prod.html
 https://www.nndc.bnl.gov/ensdf/
 https://www-nds.iaea.org/public/ensdf_pgm/
 https://www-nds.iaea.org/amdc/
+
+
+
+<img width="492" height="310" alt="image" src="https://github.com/user-attachments/assets/d5a5cfd8-9515-4ef6-a259-9ecce3566428" />
+
+
