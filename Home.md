@@ -184,6 +184,48 @@ following that link https://www-nds.iaea.org/relnsd/vcharthtml/api_v0_guide.html
 
 [livechart.csv](https://github.com/user-attachments/files/23282047/livechart.csv)
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/ba5239fb-8154-4bc9-b962-a8f177596162" />
+
 
 # Actually that are disciple people do in KB = konstruktor 🌉 büros, but nobody belives genetic sequency, becquse nobody came from so long way from galaxy ⛍ , but that are not reasone like habitants of Mursee of Real ITALY & EuroPE shown on MAP, there so called NEW 3ELLANd stay alone after some cataclismes like lonley d'B.ITALY 
 
+so about quantill shown on image uPpstares
+
+
+https://ru.wikipedia.org/wiki/Квантиль
+
+Если вероятность задана в [процентах](https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D0%BD%D1%82), то квантиль называется процентилем или перцентилем
+
+https://ru.wikipedia.org/wiki/Вероятностное_пространство
+
+<img width="82" height="23" alt="image" src="https://github.com/user-attachments/assets/5682319a-6a46-4e25-ac5a-a5a63486f737" />
+
+Вероя́тностное простра́нство — понятие, введённое А. Н. Колмогоровым в 30-х годах XX века для формализации понятия вероятности, которое дало начало бурному развитию теории вероятностей как строгой математической дисциплины.
+
+fraktil   
+
+https://da.wikipedia.org/wiki/Observationssæt
+
+Et observationssæt udgøres af de hændelser, som indgår i en given måling. Antallet af observationer betegnes ved bogstavet n (ჼ]ნ[Б). Der skelnes mellem absolutte og tilfældige hændelser. Anvendes især i matematik.
+
+[Изобары](https://media.windy.app/isobars)
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/06a264c3-1d45-4bfd-a32b-b491fea93c93" />
+
+
+ἴσος [isos] «одинаковый» + βάρος  вес = ი.неттО  и.ჼ჻РуттО  
+
+🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚🚛🚚
+
+👻🥕 spontant teknad lastbilarჼAPp, vilka jag ej räknad inom sluttet representerar 46 chromosomer, eller 🌊 vÅг cklass, kompleterad i 3000 barnsckolan med 4 cklasser iffyld med 46 av varje, typ Ti Lande'TS 🌀 CyჼAMი  ჩუნამი Cynammi offradicarerrna ... ödlat igen av ☠ dödde 💊 Medickers orphan barn, då 
+SOS barnfarm förbreddes tills Pepublick masstaber ... då "förbättrades" barnväxandekvaliteetter med att höja RassobiЯR (PASSObyAR) & STyRANdier av barnmörskor omplacerande riketsmor ... tallande att de har injecterad genmaterialet dirrekt till sitt СШÅ, men de fick något deffecter, då blev ett måsste att skappa defacto Pepublicer med PediatrŒRs Residenter (modellr av WavMjauN ШАумЯнი fotostudier runt om ARpARAтт FujibÆRg) ...
+
+[Изоба́ры ჼuclide®](https://ru.wikipedia.org/wiki/Изобары) (в ед.ч. изоба́р; др.-греч. ἴσος [isos] «одинаковый» + βάρος [baros] «вес») — нуклиды разных элементов, имеющие одинаковое массовое число; например, изобарами являются 40Ar, 40K, 40Ca. Термин предложен в 1918 году британским химиком [Альфредом Уолтером Стюартом](https://ru.wikipedia.org/wiki/Стюарт,_Альфред_Уолтер).
+
+[[ШикиПРеДиАтР(https://ru.wikipedia.org/wiki/Изобары) TbIiCSAPisobar©_II](https://github.com/barionleg/react-force-graph/wiki/ISObARS_II)
+
+
+Intressant är att så kallad Skyskrapporrn vilka är uPpbygt mest av metallfermer  och skulle vara växthusar inom CiTY, då de skiskrapporn som messt konkurslokomotiver stående inom CiTYbARELIEFF vilket möligt att se från hörisontlinjer, vissande olika charter aktuellt för epoques Vissenschafft, VettenskäPpt, НАµкАჼ eller მე©ჼიერები fån olika brancher av A.g.Æ©тRuNИАвтŒ® 
+
+
+ÅㅎიнезнайкА
