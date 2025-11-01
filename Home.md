@@ -167,3 +167,7 @@ at same time I research my grandparants work and one of most interested part are
 
 <img width="398" height="322" alt="image" src="https://github.com/user-attachments/assets/d07f052d-b88b-49ec-8c80-15cac9dc4331" />
 
+<img width="462" height="288" alt="image" src="https://github.com/user-attachments/assets/5847959b-e6d8-4fee-acaf-2aa6a4bcfbdb" />
+
+<img width="430" height="148" alt="image" src="https://github.com/user-attachments/assets/79b75503-e2da-472b-b767-dfebcfb6f0ea" />
+
