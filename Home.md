@@ -151,9 +151,19 @@ Reactors are many types as vwell reactions ...
 
 simple dicay models happends in our grbidge bucket (more advanced garbidge rectors are komposterrör; if I stay bit more in my Nordic CibarniR SybærnµC), when for example 🍌 bananic moundir ⚛ atomes decay ...
 
+2 bait datafile livechart arrived with simple 1
 
 <img width="492" height="310" alt="image" src="https://github.com/user-attachments/assets/d5a5cfd8-9515-4ef6-a259-9ecce3566428" />
 <img width="495" height="314" alt="image" src="https://github.com/user-attachments/assets/3dab4e70-5a98-4def-8316-2c176c18cda6" />
 <img width="496" height="311" alt="image" src="https://github.com/user-attachments/assets/8f399819-49d0-4973-a38e-ee3800617997" />
 
+but here are interested to bau charts ...  (chats = ХАТ are åthers, как ХАТ ГАРТ = ХАТ ГАРД, мол говорит икона, и это кассалось имменно меддтехнискли ... 
+
+API CLI thing by Simebits & Strunebits TჸeDBARµ© 
+
+.ru = uR. by Physic Chemie and there are no elections, but errections aroma loverrinnas, who choose dried plastic ჯილდო ... but even they cheat me I am ready to modify  those tool to spectacular one if they want off course, but I not belive anything of dauscrebeli ... they have to come here one by one or by pears ... for simbolic (monumental lektion how to talk by third eyes, t.k.w.i.m. they know what i mean? )
+
+at same time I research my grandparants work and one of most interested part are to find out those results in research of caves and factors which made possible to surrvive in such spaces for very long time ... ity are fundamental of model that past, when lonley planet searched such great SPACECRAFT here are with nearby "stars" or sidereacQтОЯRsc ...
+
+<img width="398" height="322" alt="image" src="https://github.com/user-attachments/assets/d07f052d-b88b-49ec-8c80-15cac9dc4331" />
 
