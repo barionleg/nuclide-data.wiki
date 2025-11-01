@@ -6,9 +6,11 @@ on Physic_Chemie enad dialect LOMONOSOV & MENdELEEV I understand better, then on
 
 I am bad 🛁 🎭 teacher , but I can (could) fulltank with knowledges by gencontact 🔰 way or d'bargenckontackT ... beacause imagine multiway cable, where much informacion goes and it's jack ... dedali & mammali = feminin & masculine ... man & woman jacks ... 
 
-short 'deviation' from hauptminde: there are also simplified variants of complicated cablage, with just a two contacts, but how many and how fast information ℹ will goes thrue 📺⚟  TჸRuE ... because  genetic materials from both sides like from mans & momans are just baseversion ... but most information or our 🧠⛽ "ARSI", ÄÅR©hyxი 🔆 teleported at orgasmus ... from faders orgaHიsme to moders organismenностъ ... 
+short 'deviation' from hauptminde: there are also simplified variants of complicated cablage, with just a two contacts, but how many and how fast information ℹ will goes thrue 📺⚟  TჸRuE ... because  genetic materials from both sides like from mans & momans are just baseversion ... but most information or our 🧠⛽ "ARSI", ÄÅR©hyxი 🔆 teleported at orgasmus ... from faders orgaHიsme to moders organismenностъ ... so at very short time periodics of orgasmus from mothers and fathers genetic ends or organs neiron förbindnungen goes enormt DBinformacion, wich following so called spermatosoid to mothereggs innutti. at that moment genesis or Knew UniversuM s mini model, like a brain of embrioჼ will grew uPp innutti of moders 
+innermine.                                                                                               
 
-diræctor ERiCSSoN \ errections smell (AROMA)
+diræctor ERiCSSoN \ errections smell (AROMA), by Cuneiform (levitacion teleportaascions 🔝🦒 topographic d3eㅎლი visualisation).
+
 
 dedicated тО тЁтИ ТАМАРА АРАМАТъ ЖЕСКщიнА арамать ДруггОвАЯ ... ПРерсонАжкА моегО нАшегО PAckA.g.e: вая и коя ...
 
@@ -17,7 +19,10 @@ dedicated тО тЁтИ ТАМАРА АРАМАТъ ЖЕСКщიнА арама
 ВАhიЛЯ℞QmAgРУЛИСЪ                    
 
 
-                                                                                                                                                                                                                                     
+   RARIS FRÅN_CE_ㅎАНიკcouRჼАЯ             
+
+
+                                                                                                                                                                                                                     
 
 <html>
 <body>
