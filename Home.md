@@ -147,7 +147,12 @@ https://www-nds.iaea.org/public/ensdf_pgm/
 https://www-nds.iaea.org/amdc/
 
 
+Reactors are many types as vwell reactions ... 
+
+simple dicay models happends in our grbidge bucket (more advanced garbidge rectors are komposterrör; if I stay bit more in my Nordic CibarniR SybærnµC), when for example 🍌 bananic moundir ⚛ atomes decay ...
+
 
 <img width="492" height="310" alt="image" src="https://github.com/user-attachments/assets/d5a5cfd8-9515-4ef6-a259-9ecce3566428" />
+<img width="497" height="307" alt="image" src="https://github.com/user-attachments/assets/0dbaf20c-afd4-46b4-b94c-1c8296712003" />
 
 
