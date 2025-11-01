@@ -222,7 +222,7 @@ SOS barnfarm förbreddes tills Pepublick masstaber ... då "förbättrades" barn
 
 [Изоба́ры ჼuclide®](https://ru.wikipedia.org/wiki/Изобары) (в ед.ч. изоба́р; др.-греч. ἴσος [isos] «одинаковый» + βάρος [baros] «вес») — нуклиды разных элементов, имеющие одинаковое массовое число; например, изобарами являются 40Ar, 40K, 40Ca. Термин предложен в 1918 году британским химиком [Альфредом Уолтером Стюартом](https://ru.wikipedia.org/wiki/Стюарт,_Альфред_Уолтер).
 
-[ШикиПРеДиАтР(https://ru.wikipedia.org/wiki/Изобары) __||__ [TbIiCSAPisobar©_II](https://github.com/barionleg/react-force-graph/wiki/ISObARS_II)
+[ШикиПРеДиАтР](https://ru.wikipedia.org/wiki/Изобары) __||__ [TbIiCSAPisobar©_II](https://github.com/barionleg/react-force-graph/wiki/ISObARS_II)
 
 
 Intressant är att så kallad Skyskrapporrn vilka är uPpbygt mest av metallfermer  och skulle vara växthusar inom CiTY, då de skiskrapporn som messt konkurslokomotiver stående inom CiTYbARELIEFF vilket möligt att se från hörisontlinjer, vissande olika charter aktuellt för epoques Vissenschafft, VettenskäPpt, НАµкАჼ eller მე©ჼიერები fån olika brancher av A.g.Æ©тRuNИАвтŒ® 
