@@ -171,3 +171,8 @@ at same time I research my grandparants work and one of most interested part are
 
 <img width="430" height="148" alt="image" src="https://github.com/user-attachments/assets/79b75503-e2da-472b-b767-dfebcfb6f0ea" />
 
+so here we got 2 bait a nuclear chart or diagramm with one simle charachter
+
+<img width="755" height="292" alt="image" src="https://github.com/user-attachments/assets/f81d9abe-b533-4a93-beca-1e8495281f9f" />
+
+
